@@ -40,13 +40,13 @@ nav a { white-space: nowrap; }
 <main>
 <section id="privacy">
 <p>This translation is provided for convenience only. If it differs from the Simplified Chinese version, the Simplified Chinese version prevails.</p>
-<p>Last updated: December 14, 2026 · Effective: December 14, 2026</p>
+<p>Last updated: December 15, 2026 · Effective: December 15, 2026</p>
 <p>SoYiMemo (the “App”) is developed and operated by Wang Yunzhao (“we” or “us”). This policy explains how the App handles your information.</p>
 <h2>Summary</h2>
-<p><strong>The App does not collect or upload any of your personal information.</strong> Your notes, lists, and settings are stored on your own devices. We cannot see or access them.</p>
+<p><strong>We do not collect any of your personal information.</strong> Your notes, lists, and settings are stored on your own devices. If you turn on iCloud Sync, your notebook is also stored in your own iCloud. In either case, we cannot see or access them.</p>
 <p>The App has no accounts and no servers of our own, and it does not include any third-party SDKs (including analytics, advertising, crash reporting, and push notifications).</p>
 <h2>Information We Do Not Collect</h2>
-<p>The App does not collect or upload any of the following information, and does not share it with any third party:</p>
+<p>We do not collect any of the following information and do not share it with any third party (if you turn on iCloud Sync, your notebook is stored in your own iCloud; see “Where Your Data Is Stored”):</p>
 <ul>
   <li>The notes, lists, titles, categories, dates, and footer text you write</li>
   <li>Identity and contact information, such as your name, phone number, email address, and contacts</li>
@@ -56,22 +56,34 @@ nav a { white-space: nowrap; }
   <li>Payment information, such as card numbers, your Apple Account password, and your billing address</li>
 </ul>
 <h2>Where Your Data Is Stored</h2>
-<p>The App stores your notebook and a copy of any photo you choose as the background of a Lock Screen wallpaper in its own storage on your iPhone or iPad. The App does not sync your notebook to the cloud or between iPhones or iPads.</p>
+<p>The App stores your notebook and a copy of any photo you choose as the background of a Lock Screen wallpaper in its own storage on your iPhone, iPad, or Mac.</p>
 <ul>
-  <li><strong>Apple Watch</strong> —&nbsp;If the App is installed on your paired Apple Watch, your iPhone uses the system’s WatchConnectivity framework to send the watch a condensed copy of your notebook locally. It includes categories, note text, list items, and reminder status. Your watch caches the last copy it received and sends changes you make on the watch back to your iPhone to be saved. The App does not use a server or iCloud to sync this data.</li>
-  <li><strong>Widgets and Live Activities</strong> —&nbsp;The App saves a condensed copy of your notebook in local storage it shares with its extensions (an App Group). Widgets have read-only access to this copy. Notes and lists may appear on your Home Screen, Lock Screen, or Dynamic Island.</li>
+  <li><strong>iCloud Sync (off by default)</strong> —&nbsp;The App syncs only after you turn this on in Settings › iCloud Sync. It then uses Apple’s iCloud (a CloudKit private database) to sync your notebook between the iPhones, iPads, and Macs that are signed in to the same iCloud account and also have syncing turned on. This covers the content, color, date, and category of your notes and lists, category names, the order of both, notes you have taken down, and the times at which these were changed or deleted. The content is encrypted on your device before it is uploaded. It is kept in your own iCloud, uses your iCloud storage, and is handled by Apple under its privacy policy. We have no access to your iCloud data and cannot see it. Reminders you set, wallpaper background photos, widget and Dynamic Island styles, and settings such as appearance and language are not synced. If you turn syncing off, what is already in iCloud stays there. You can delete it where your device’s settings manage iCloud storage.</li>
+  <li><strong>Apple Watch</strong> —&nbsp;If the App is installed on your paired Apple Watch, your iPhone uses the system’s WatchConnectivity framework to send the watch a condensed copy of your notebook locally. It includes categories, note text, list items, and reminder status. Your watch caches the last copy it received and sends changes you make on the watch back to your iPhone to be saved. This transfer between your watch and iPhone does not go through a server or iCloud.</li>
+  <li><strong>Widgets and Live Activities</strong> —&nbsp;The App saves a condensed copy of your notebook, along with the stickers you make, in local storage it shares with its extensions (an App Group). Widgets and Live Activities can only read this data. Notes, lists, and stickers may appear on your Home Screen, Lock Screen, or Dynamic Island.</li>
   <li><strong>Text and images you share with the App</strong> —&nbsp;The share extension temporarily stores the content you choose in an inbox in that same shared storage. The App reads text in images and identifies codes on your device, then tries to delete the temporary files from the inbox. Files awaiting processing may remain there until you next open the App. Codes the App recognizes may be saved to a list and shown on the Lock Screen or Dynamic Island.</li>
 </ul>
-<p>The App also stores a few settings on your device, such as Dark Mode, your theme, and a local record of your membership status (used to show your membership status when the App Store temporarily cannot be reached). This information also never leaves your device.</p>
+<p>The App also stores a few settings on your device, such as Dark Mode, your theme, and a local record of your membership status (used to show your membership status when the App Store temporarily cannot be reached). This information never leaves your device.</p>
 <p>If you have turned on iCloud Backup or backups to a computer on your device, the system may include the App’s data in your backups under Apple’s rules. You control this in your device settings, and we cannot access these backups.</p>
 <h2>System Permissions</h2>
 <p>The App asks for a permission only when you tap the feature that needs it, never at launch:</p>
 <ul>
   <li><strong>Photos (Add Photos Only)</strong>: When you tap Save to Photos, the App saves the long image or Lock Screen wallpaper it generated to your photo library. The App does not ask for permission to read your photo library and cannot browse the photos in it.</li>
-  <li><strong>Background photo (no permission needed)</strong>: When you choose one of your own photos as the background of a Lock Screen wallpaper, you pick it in the system photo picker, and the App receives only the photo you select. The App keeps a copy of it on this device to generate the wallpaper. The photo is never uploaded, and you can change or remove it at any time in Adjust Photo.</li>
+  <li><strong>Background photos and stickers (no permission needed)</strong>: When you choose a photo as the background of a Lock Screen wallpaper, or to make a sticker for a widget, the Lock Screen card, or the Dynamic Island, you pick it in the system photo picker, and the App receives only the photo you select. The App keeps a copy of a background photo on this device to generate the wallpaper. For a sticker, the system lifts the subject out of the photo on your device, and the App keeps only the finished sticker. These photos are never uploaded. You can change or remove a background at any time in Adjust Photo, and a sticker at any time on the Sticker page.</li>
+  <li><strong>Notifications</strong>: The App asks the first time you turn on Notification under Reminder. At the time you choose, the system on this device delivers the notification; no server is involved. It shows the note’s title and part of its content, and may appear on your Lock Screen.</li>
   <li><strong>Reminders</strong>: When you choose to load your reminders in Import, the App reads list names, reminder text, and completion status so that you can choose which ones to copy as lists. The App never changes your reminders in the Reminders app. Imported lists are stored and synced like other lists.</li>
 </ul>
 <p>You can turn off these permissions at any time in your device’s Settings app. The App’s other features keep working as usual.</p>
+<h2>Using the App on a Mac</h2>
+<p>On a Mac, the App makes desktop wallpapers instead of Lock Screen wallpapers. What this policy says about Lock Screen wallpapers also applies to desktop wallpapers. The other differences are:</p>
+<ul>
+  <li><strong>Background photo</strong> —&nbsp;Besides using the system photo picker, you can choose an image from a file. The App still receives only the image you select.</li>
+  <li><strong>Desktop wallpaper images</strong> —&nbsp;When you set a note as your wallpaper, the App keeps the generated image in its own storage so that macOS can show it. Only the 12&nbsp;most recent images are kept. They contain the content of your notes and are not synced to iCloud. Deleting a note does not delete these images or change a wallpaper you have already set.</li>
+  <li><strong>Backups</strong> —&nbsp;If you use Time Machine, it may include the App’s data in its backups.</li>
+  <li><strong>Turning off permissions</strong> —&nbsp;Turn off the Photos or Reminders permission in System Settings, under Privacy &amp; Security.</li>
+  <li><strong>Deleting a note</strong> —&nbsp;Right-click a note and choose “Delete Note”, or open it and click “Delete Note” in the toolbar. Then click “Delete Permanently”. To put back or permanently delete a note in Taken Down, right-click it as well.</li>
+  <li><strong>Deleting the App</strong> —&nbsp;After you move the App to the Trash, your notebook and the desktop wallpaper images may remain on that Mac. “Help &amp; Contact” explains how to remove them.</li>
+</ul>
 <h2>Membership Purchases</h2>
 <p>Purchases, charges, renewals, cancellations, and refunds of memberships are all handled by Apple through the App Store. We never receive your card information, Apple Account password, or billing address. The App only reads, on your device, the purchase records that Apple provides, to determine whether to enable membership features.</p>
 <p>SoYiNote is our other app, and Lifetime Membership works in both. Once the App confirms that you bought Lifetime Membership in it, it saves a record in your device’s keychain that contains only the product identifier and the date it was confirmed, so that SoYiNote can read it; the App also reads the same kind of record saved by SoYiNote. With iCloud Keychain turned on, Apple syncs this record to your other devices. It contains no name, Apple Account, or note content, and we never receive it. If Lifetime Membership is refunded, the record is removed.</p>
@@ -82,8 +94,8 @@ nav a { white-space: nowrap; }
 <p>You can manage your data directly on your devices.</p>
 <ul>
   <li><strong>View and edit</strong>: Open any note or list in the App.</li>
-  <li><strong>Delete</strong> —&nbsp;On the desk, open a note and tap “Delete Note”. Once you confirm, the note is permanently deleted and cannot be recovered. Notes deleted from the desk don’t go to Taken Down. If you still have notes you took down earlier, go to Settings › Taken Down and touch and hold a note. You can put it back on the desk or tap “Delete Permanently” and confirm. Deleting the App removes the notebook from that device. Widgets and Apple Watch may still show earlier content until they refresh. We do not have a copy and cannot recover it for you.</li>
-  <li><strong>Withdraw permissions</strong>: Turn off the Photos or Reminders permission in your device’s Settings app.</li>
+  <li><strong>Delete</strong> —&nbsp;On the desk, open a note and tap “Delete Note”. Once you confirm, the note is permanently deleted from that device and cannot be recovered. It does not go to Taken Down on that device. For a note that is already in Taken Down, go to Settings › Taken Down and touch and hold it. You can put it back on the desk or tap “Delete Permanently” and confirm. With iCloud Sync on, the content of the deleted note is also removed from iCloud, where only its identifier and the time of deletion remain. Your other devices with syncing on move their own copy to Taken Down, and you need to delete it permanently there as well. Deleting the App removes the notebook from that device (for a Mac, see “Using the App on a Mac”) but not what is already in iCloud. You can delete that where your device’s settings manage iCloud storage. Widgets and Apple Watch may still show earlier content until they refresh. We do not have a copy and cannot recover it for you.</li>
+  <li><strong>Withdraw permissions</strong>: Turn off the Photos, Reminders, or Notifications permission in your device’s Settings app.</li>
   <li><strong>Export</strong>: Save or send your content as a long image or Lock Screen wallpaper, or with the share feature.</li>
 </ul>
 <h2>Minors</h2>
